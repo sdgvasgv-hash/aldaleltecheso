@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تسجيل الدخول | الدليل الذكي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@500;600&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body data-page="admin-login">
+  <div class="admin-login">
+    <div class="login-card">
+      <h1>تسجيل دخول الإدارة</h1>
+      <p>استخدم بيانات الدخول التجريبية للوصول إلى لوحة التحكم.</p>
+      <form id="loginForm" class="form-grid">
+        <input id="loginEmail" type="email" placeholder="البريد الإلكتروني" required>
+        <input id="loginPassword" type="password" placeholder="كلمة المرور" required>
+        <button class="btn" type="submit">تسجيل الدخول</button>
+        <div id="loginNote" class="note"></div>
+      </form>
+      <small>الافتراضي: admin@smartguide.com / SmartGuide2026</small>
+    </div>
+  </div>
+
+  <script src="../data/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
+
+

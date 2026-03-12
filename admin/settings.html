@@ -1,0 +1,80 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إعدادات الموقع | الدليل الذكي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@500;600&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body data-page="admin-settings">
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <h2>الدليل الذكي</h2>
+      <p>لوحة التحكم</p>
+      <nav class="admin-nav">
+        <a href="dashboard.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="services.html">الخدمات</a>
+        <a href="projects.html">المشاريع</a>
+        <a href="settings.html">إعدادات الموقع</a>
+        <a href="../index.html">عرض الموقع</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <div class="admin-topbar">
+        <div>
+          <h1>إعدادات الموقع</h1>
+          <p>تحكم في الهوية البصرية والبيانات الأساسية للموقع.</p>
+        </div>
+        <div class="admin-actions">
+          <button id="resetDataBtn" class="btn btn-outline" type="button">تحديث البيانات من الملف</button>
+          <button id="logoutBtn" class="btn btn-outline">تسجيل الخروج</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>بيانات الشركة والواجهة</h3>
+        <form id="settingsForm" class="form-grid">
+          <input id="companyName" type="text" placeholder="اسم الشركة" required>
+          <input id="companyTagline" type="text" placeholder="الشعار أو الوصف المختصر">
+          <input id="companyPhone" type="text" placeholder="رقم الهاتف">
+          <input id="companyEmail" type="email" placeholder="البريد الإلكتروني">
+          <textarea id="companyAddress" placeholder="العنوان"></textarea>
+
+          <input id="logoUrl" type="text" placeholder="رابط شعار الشركة (اختياري)">
+          <input id="logoFile" type="file" accept="image/*">
+
+          <input id="heroUrl" type="text" placeholder="رابط صورة الواجهة الرئيسية (اختياري)">
+          <input id="heroFile" type="file" accept="image/*">
+
+          <div class="grid">
+            <label>اللون الأساسي</label>
+            <input id="primaryColor" type="color" value="#0b1736">
+            <label>اللون الثانوي</label>
+            <input id="accentColor" type="color" value="#d72638">
+          </div>
+
+          <textarea id="galleryUrls" placeholder="روابط صور المعرض (كل رابط في سطر)"></textarea>
+          <input id="galleryFiles" type="file" accept="image/*" multiple>
+
+          <div id="galleryPreview" class="preview-grid"></div>
+
+          <button class="btn" type="submit">حفظ الإعدادات</button>
+          <div id="settingsNote" class="note"></div>
+        </form>
+      </div>
+    </main>
+  </div>
+
+  <script src="../data/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
+
+
+

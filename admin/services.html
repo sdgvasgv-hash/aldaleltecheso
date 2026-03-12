@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>إدارة الخدمات | الدليل الذكي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@500;600&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body data-page="admin-services">
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <h2>الدليل الذكي</h2>
+      <p>لوحة التحكم</p>
+      <nav class="admin-nav">
+        <a href="dashboard.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="services.html">الخدمات</a>
+        <a href="projects.html">المشاريع</a>
+        <a href="settings.html">إعدادات الموقع</a>
+        <a href="../index.html">عرض الموقع</a>
+      </nav>
+    </aside>
+    <main class="admin-main">
+      <div class="admin-topbar">
+        <div>
+          <h1>إدارة الخدمات</h1>
+          <p>إضافة وتحديث خدمات الشركة.</p>
+        </div>
+        <button id="logoutBtn" class="btn btn-outline">تسجيل الخروج</button>
+      </div>
+
+      <div class="card">
+        <h3>إضافة / تعديل خدمة</h3>
+        <form id="serviceForm" class="form-grid">
+          <input id="serviceId" type="hidden">
+          <input id="serviceTitle" type="text" placeholder="عنوان الخدمة" required>
+          <textarea id="serviceDescription" placeholder="وصف الخدمة" required></textarea>
+          <input id="serviceImageUrl" type="text" placeholder="رابط أيقونة/صورة (اختياري)">
+          <input id="serviceImageFile" type="file" accept="image/*">
+          <div class="grid">
+            <button id="serviceSubmit" class="btn" type="submit">حفظ الخدمة</button>
+            <button id="serviceReset" class="btn btn-outline" type="button">مسح النموذج</button>
+          </div>
+          <div id="serviceNote" class="note"></div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>الخدمات الحالية</h3>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>العنوان</th>
+              <th>الوصف</th>
+              <th>الإجراءات</th>
+            </tr>
+          </thead>
+          <tbody id="serviceList"></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script src="../data/data.js"></script>
+  <script src="../js/storage.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
+
+
